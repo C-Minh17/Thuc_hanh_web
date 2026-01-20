@@ -42,6 +42,12 @@
 		icon: 'OrderedListOutlined',
 		component: './TodoList',
 	},
+	{
+		path: '/bt01',
+		name: 'Bài tập 01',
+		icon: 'OrderedListOutlined',
+		component: './BT01',
+	},
 
 	// DANH MUC HE THONG
 	// {
