@@ -48,6 +48,23 @@
 		icon: 'OrderedListOutlined',
 		component: './BT01',
 	},
+	{
+		path: '/TH01',
+		name: 'Thực hành 01',
+		icon: "OrderedListOutlined",
+		routes: [
+			{
+				name: 'Đoán số',
+				path: './doan-so',
+				component: './TH01/doan-so',
+			},
+			{
+				name: 'Quản lý học tập',
+				path: './quan-ly-hoc-tap',
+				component: './TH01/quan-ly-hoc-tap',
+			},
+		],
+	},
 
 	// DANH MUC HE THONG
 	// {
