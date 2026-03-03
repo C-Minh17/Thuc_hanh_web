@@ -14,6 +14,7 @@ const mockdata = [
 
 const BaiTap01 = () => {
   const [data, setData] = useState(mockdata)
+  const [dataId, setDataId] = useState<any>({})
   const [isOpen, setIsOpen] = useState<boolean>(false)
   const [search, setSearch] = useState<string>("")
 
@@ -45,21 +46,29 @@ const BaiTap01 = () => {
     {
       dataIndex: 'quantity',
       render: (_: any, record: any) => (
-        <Popconfirm
-          title="Are you sure to delete this column?"
-          onConfirm={() => {
-            const dataDelete = data.filter(item => item.id !== record.id)
-            setData(dataDelete)
-            message.success("xóa thành công")
-          }}
-          onCancel={() => { }}
-          okText="Yes"
-          cancelText="No"
-        >
-          <Button >
-            <DeleteOutlined />
+        <>
+          <Popconfirm
+            title="Are you sure to delete this column?"
+            onConfirm={() => {
+              const dataDelete = data.filter(item => item.id !== record.id)
+              setData(dataDelete)
+              message.success("xóa thành công")
+            }}
+            onCancel={() => { }}
+            okText="Yes"
+            cancelText="No"
+          >
+            <Button >
+              <DeleteOutlined />
+            </Button>
+          </Popconfirm>
+          <Button onClick={() => {
+            setDataId(record)
+            setIsOpen(true)
+          }}>
+            sửa
           </Button>
-        </Popconfirm>
+        </>
       )
     },
   ]
@@ -82,7 +91,7 @@ const BaiTap01 = () => {
         />
       </div>
       <Table dataSource={filteredData} columns={columns} />;
-      <FormBT isOpen={isOpen} setIsOpen={setIsOpen} setData={setData} data={data} />
+      <FormBT isOpen={isOpen} setIsOpen={setIsOpen} setData={setData} data={data} dataId={dataId} setDataId={setDataId} />
     </>
   )
 }
