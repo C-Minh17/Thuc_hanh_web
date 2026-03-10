@@ -65,6 +65,23 @@
 			},
 		],
 	},
+	{
+		path: '/TH02',
+		name: 'Thực hành 02',
+		icon: "OrderedListOutlined",
+		routes: [
+			{
+				name: 'Oẳn tù tì',
+				path: './oan-tu-ti',
+				component: './TH02/oan-tu-ti',
+			},
+			{
+				name: 'Quản lý câu hỏi',
+				path: './quan-ly-cau-hoi',
+				component: './TH02/quan-ly-cau-hoi',
+			},
+		],
+	},
 
 	// DANH MUC HE THONG
 	// {
