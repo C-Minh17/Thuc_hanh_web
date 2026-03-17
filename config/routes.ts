@@ -82,7 +82,12 @@
 			},
 		],
 	},
-
+	{
+		path: '/TH03',
+		name: 'Thực hành 03',
+		icon: 'OrderedListOutlined',
+		component: './TH03',
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
