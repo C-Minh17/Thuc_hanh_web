@@ -88,6 +88,12 @@
 		icon: 'OrderedListOutlined',
 		component: './TH03',
 	},
+	{
+		path: '/TH04',
+		name: 'Thực hành 04',
+		icon: 'OrderedListOutlined',
+		component: './TH04',
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
