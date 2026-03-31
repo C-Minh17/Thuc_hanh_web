@@ -1,4 +1,4 @@
-import React, { useState, useEffect } from 'react';
+import { useState, useEffect } from 'react';
 import { Table, Button, Modal, Form, Input, DatePicker, Select, Space, Popconfirm, message } from 'antd';
 import { QuyetDinhService, SobaVanBangService, QuyetDinhTotNghiep as IQuyetDinh, SoVanBang as ISoVanBang } from '../services';
 import { PlusOutlined, EditOutlined, DeleteOutlined } from '@ant-design/icons';
@@ -59,16 +59,16 @@ const QuyetDinhTotNghiep = () => {
 
   const columns = [
     { title: 'Số QĐ', dataIndex: 'soQuyetDinh', key: 'soQuyetDinh' },
-    { 
-      title: 'Ngày ban hành', 
-      dataIndex: 'ngayBanHanh', 
+    {
+      title: 'Ngày ban hành',
+      dataIndex: 'ngayBanHanh',
       key: 'ngayBanHanh',
       render: (val: string) => val ? moment(val).format('DD/MM/YYYY') : ''
     },
     { title: 'Trích yếu', dataIndex: 'trichYeu', key: 'trichYeu' },
-    { 
-      title: 'Sổ văn bằng (Năm)', 
-      dataIndex: 'idSoVanBang', 
+    {
+      title: 'Sổ văn bằng (Năm)',
+      dataIndex: 'idSoVanBang',
       key: 'idSoVanBang',
       render: (id: string) => {
         const book = soVanBangs.find(b => b.id === id);
