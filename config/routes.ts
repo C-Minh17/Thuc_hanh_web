@@ -1,4 +1,4 @@
-﻿export default [
+export default [
 	{
 		path: '/user',
 		layout: false,
@@ -99,6 +99,12 @@
 		name: 'Thực hành 05',
 		icon: 'OrderedListOutlined',
 		component: './TH05',
+	},
+	{
+		path: '/TH06',
+		name: 'Thực hành 06',
+		icon: 'OrderedListOutlined',
+		component: './TH06',
 	},
 	// DANH MUC HE THONG
 	// {

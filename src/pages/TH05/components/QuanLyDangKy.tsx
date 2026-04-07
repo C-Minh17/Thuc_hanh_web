@@ -16,7 +16,6 @@ const QuanLyDangKy: React.FC = () => {
   const [rejectingIds, setRejectingIds] = useState<string[]>([]);
   const [rejectReasonForm] = Form.useForm();
 
-  // Single form modal
   const [isFormModalVisible, setIsFormModalVisible] = useState(false);
   const [editingReg, setEditingReg] = useState<Registration | null>(null);
   const [regForm] = Form.useForm();
@@ -176,7 +175,6 @@ const QuanLyDangKy: React.FC = () => {
         scroll={{ x: 'max-content' }}
       />
 
-      {/* Reject Modal */}
       <Modal
         title="Từ chối đơn đăng ký"
         visible={isRejectModalVisible}
@@ -190,7 +188,6 @@ const QuanLyDangKy: React.FC = () => {
         </Form>
       </Modal>
 
-      {/* Add/Edit Modal */}
       <Modal title={editingReg ? "Chi tiết/Sửa đơn" : "Tạo đơn đăng ký"} visible={isFormModalVisible} onOk={handleSaveForm} onCancel={() => setIsFormModalVisible(false)} width={800}>
         <Form form={regForm} layout="vertical">
           <div style={{ display: 'flex', flexWrap: 'wrap', gap: '0 16px' }}>
