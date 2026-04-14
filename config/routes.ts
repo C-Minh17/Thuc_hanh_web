@@ -106,6 +106,12 @@ export default [
 		icon: 'OrderedListOutlined',
 		component: './TH06',
 	},
+	{
+		path: '/KTGK',
+		name: 'Kiểm tra giữa kì',
+		icon: 'OrderedListOutlined',
+		component: './KTGK',
+	},
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
