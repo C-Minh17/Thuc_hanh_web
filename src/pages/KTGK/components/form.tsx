@@ -64,7 +64,6 @@ const CourseForm = (props: Props) => {
           {
             validator: (_, value) => {
               if (!value) return Promise.resolve();
-              // Kiểm tra trùng tên khóa học
               const isDuplicate = courses.some(
                 (c) =>
                   c.name.trim().toLowerCase() === value.trim().toLowerCase() &&
