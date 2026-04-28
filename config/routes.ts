@@ -118,6 +118,13 @@ export default [
 		icon: 'OrderedListOutlined',
 		component: './TH07',
 	},
+	{
+		path: '/TH08',
+		name: 'Thực hành 08',
+		icon: 'OrderedListOutlined',
+		component: './TH08',
+	},
+
 	// DANH MUC HE THONG
 	// {
 	// 	name: 'DanhMuc',
